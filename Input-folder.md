@@ -1,35 +1,42 @@
 ## Folder organization
-BiG-SLiCE organizes its input BGC files into **datasets** and **genomes**. A typical input folder may look like this:
-***
-* input_folder/
-  * datasets.tsv
-  * dataset_1/
-    * genome_1A/
-      * genome_1A.region001.gbk
-      * genome_1A.region002.gbk
-      * ...
-    * genome_1B/
-      * ...
-    * ...
-  * dataset_2/
-    * genome_2A/
-      * ...
-    * ...
-  * dataset_3/
-    * genome_3A/
-      * ...
-    * ...
-  * taxonomy/
-    * taxonomy_dataset_1.tsv
-    * taxonomy_dataset_2.tsv
-    * ...
-***
-Further explanation of each folder and file can be seen below.
+To fully utilize its powerful features, BiG-SLiCE expects its input BGC files to be organized into **datasets** and **genomes**. A typical input folder may look like this:
+
+> * input_folder/
+>   * datasets.tsv
+>   * dataset_1/
+>     * genome_1A/
+>       * genome_1A.region001.gbk
+>       * genome_1A.region002.gbk
+>       * ...
+>     * genome_1B/
+>       * ...
+>     * ...
+>   * dataset_2/
+>     * genome_2A/
+>       * ...
+>     * ...
+>   * dataset_3/
+>     * genome_3A/
+>       * ...
+>     * ...
+>   * taxonomy/
+>     * taxonomy_dataset_1.tsv
+>     * taxonomy_dataset_2.tsv
+>     * ...
+
+Further explanation of these folders and files can be seen below.
 ## datasets.tsv
-...
+**[note!!] this file needs to be _exactly named_ 'datasets.tsv', and to be placed at the input folder's _root directory_.** A metadata file describing all the information needed by BiG-SLiCE to define and parse all BGCs included in the input folder. This file should be formatted as a **tab-separated file (.tsv)**, its columns filled with the following information (on exactly the same order):
+
+> 1. Dataset name
+> 2. Path to dataset folder (relative to input folder's root directory)
+> 3. Path to taxonomy file (see [<taxonomy_X.tsv> files](https://github.com/medema-group/bigslice/wiki/Input-folder#taxonomy_xtsv-files))
+> 4. Description of the dataset
+
+Lines starting with a hash symbol (#) will be skipped by the parser, and can be used e.g. to define the table headers. A template [datasets.tsv file]() can also be downloaded from the code repository to serve as a starting point.
 ## <dataset_X> folders
 ...
-## <genome_X> folders
+## <genome_X> folders & <genome_X.regionXXX.gbk> files
 ...
 ## <taxonomy_X.tsv> files
 ...
