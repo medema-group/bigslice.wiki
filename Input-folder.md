@@ -26,16 +26,16 @@ To fully utilize its powerful features, BiG-SLiCE expects its input BGC files to
 
 Further explanation of these folders and files can be seen below.
 ## datasets.tsv
-**[note!!] this file needs to be _exactly named_ 'datasets.tsv', and to be placed at the input folder's _root directory_.** A metadata file describing all the information needed by BiG-SLiCE to define and parse all BGCs included in the input folder. This file should be formatted as a **tab-separated file (.tsv)**, its columns filled with the following information (on exactly the same order):
+**[note!!] this file needs to be _exactly named_ 'datasets.tsv', and to be placed at the input folder's _root folder_.** A metadata file describing all the information needed by BiG-SLiCE to define and parse all BGCs included in the input folder. This file should be formatted as a **tab-separated file (.tsv)**, its columns filled with the following information (on exactly the same order):
 
 > 1. Dataset name
 > 2. Path to dataset folder (relative to input folder's root directory)
 > 3. Path to taxonomy file (see [<taxonomy_X.tsv> files](https://github.com/medema-group/bigslice/wiki/Input-folder#taxonomy_xtsv-files))
 > 4. Description of the dataset
 
-Lines starting with a hash symbol (#) will be skipped by the parser, and can be used e.g. to define the table headers. A template [datasets.tsv file]() can also be downloaded from the code repository to serve as a starting point.
+Lines starting with a hash symbol (#) will be skipped by the parser and can be used e.g. to define the table headers. A template [datasets.tsv file]() can also be downloaded from the code repository to serve as a starting point.
 ## <dataset_X> folders
-...
+Datasets are versatile grouping schema that can be used to categorize the collection of genomes and BGCs used in BiG-SLiCE runs. For example, it can be used to group Metagenome-Assembled Genomes (MAGs) according to their sample sources. It can also be used to group genomes and MAGs based on their original publication articles in a meta-analysis study. Genome folders should be placed directly under each dataset's folder.
 ## <genome_X> folders & <genome_X.regionXXX.gbk> files
 ...
 ## <taxonomy_X.tsv> files
