@@ -29,7 +29,7 @@ Further explanation of these folders and files can be seen below.
 **[note!!] this file needs to be _exactly named_ 'datasets.tsv', and to be placed at the input folder's _root folder_.** A metadata file describing all the information needed by BiG-SLiCE to define and parse all BGCs included in the input folder. This file should be formatted as a **tab-separated file (.tsv)**, its columns filled with the following information (on exactly the same order):
 
 > 1. Dataset name
-> 2. Path to dataset folder (relative to input folder's root directory)
+> 2. Path to dataset folder (relative to input folder's root folder)
 > 3. Path to taxonomy file (see [<taxonomy_X.tsv> files](https://github.com/medema-group/bigslice/wiki/Input-folder#taxonomy_xtsv-files))
 > 4. Description of the dataset
 
