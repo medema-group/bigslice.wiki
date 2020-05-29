@@ -1,3 +1,3 @@
 ## Run modes
-## Clustering parameters
+## Clustering algorithm's parameters
 ## CPU/RAM usage optimization
