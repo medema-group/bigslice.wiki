@@ -42,4 +42,15 @@ Datasets are versatile grouping scheme that can be used to categorize the collec
 This would be the output folders produced by antiSMASH runs, containing either **'<genome_name>.regionXXX.gbk'** (for antiSMASH 5) or **'<genome_name>.clusterXXX.gbk'** (for antiSMASH 4) files. Moreover, [MIBiG >= 2.0](https://mibig.secondarymetabolites.org/repository) files named **'BGCXXXXXXX.gbk'** (select 'Download GenBank summary file' on each entry's web page, or via the [bulk zipped download](https://mibig.secondarymetabolites.org/download) page) are also accepted. **_Make sure not to change these naming formats, as BiG-SLiCE relies on them to rapidly differentiate clustergbks from the regular ones (i.e. genome files)._**
 
 ## <taxonomy_X.tsv> files
-...
+Although taxonomy information can practically be extracted from antiSMASH 5 (and MIBiG >= 2.0) cluster genbank files (since they retain the original genome's annotation), that information doesn't come with a standardized way to assign ranks (e.g. Phylum, Genus, Species, ...) to the provided taxon names (usually semicolon-separated ';'). To ensure the best quality annotation and analysis, BiG-SLiCE requires its users to manually supply taxonomy metadata (if possible) for each dataset in the form of tab-separated file (.tsv) containing this information (in this exact order):
+
+> 1. Genome folder name (ends with '/')
+> 2. Kingdom / Domain name
+> 3. Class name
+> 4. Order name
+> 5. Family name
+> 6. Genus name
+> 7. Species name
+> 8. Organism / Strain name
+
+To keep the taxonomy names consistent across all datasets, make sure that you use the same reference database when assigning the taxons. In order to help users automate this process, BiG-SLiCE provides some python scripts that can be used to assign taxonomy based on the **original input genomes (not clustergbks)** using the [GTDB-toolkit]()) (only for fairly complete archaeal and bacterial genomes, download the script [here]()). Additionally, if the genomes were already assigned an NCBI taxonomy (e.g. it went through NCBI submission process), you can use [this script]() to extract the taxonomy metadata files straight from the genome gbks.
