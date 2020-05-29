@@ -34,9 +34,12 @@ Further explanation of these folders and files can be seen below.
 > 4. Description of the dataset
 
 Lines starting with a hash symbol (#) will be skipped by the parser and can be used e.g. to define the table headers. A template [datasets.tsv file]() can also be downloaded from the code repository to serve as a starting point.
+
 ## <dataset_X> folders
-Datasets are versatile grouping schema that can be used to categorize the collection of genomes and BGCs used in BiG-SLiCE runs. For example, it can be used to group Metagenome-Assembled Genomes (MAGs) according to their sample sources. It can also be used to group genomes and MAGs based on their original publication articles in a meta-analysis study. Genome folders should be placed directly under each dataset's folder.
+Datasets are versatile grouping scheme that can be used to categorize the collection of genomes and BGCs used within BiG-SLiCE runs. For example, it can be used to group Metagenome-Assembled Genomes (MAGs) according to their sample sources. It can also be used to group genomes and MAGs based on their original publication articles in a meta-analysis study. Genome folders should be placed directly under each dataset's folder.
+
 ## <genome_X> folders & <genome_X.regionXXX.gbk> files
 ...
+
 ## <taxonomy_X.tsv> files
 ...
