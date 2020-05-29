@@ -26,7 +26,7 @@ To fully utilize its powerful features, BiG-SLiCE expects its input BGC files to
 
 Further explanation of these folders and files can be seen below.
 ## datasets.tsv
-**[note!!] this file needs to be _exactly named_ 'datasets.tsv', and to be placed at the input folder's _root folder_.** A metadata file describing all the information needed by BiG-SLiCE to define and parse all BGCs included in the input folder. This file should be formatted as a **tab-separated file (.tsv)**, its columns filled with the following information (on exactly the same order):
+**[note!!] this file needs to be _exactly named_ 'datasets.tsv', and to be placed at the input folder's _root folder_.** A metadata file describing all the information needed by BiG-SLiCE to define and parse all BGCs included in the input folder. This file should be formatted as a **tab-separated file (.tsv)**, its columns filled with the following information (in exactly the same order):
 
 > 1. Dataset name
 > 2. Path to dataset folder (relative to input folder's root folder)
