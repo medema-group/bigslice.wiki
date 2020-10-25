@@ -19,8 +19,12 @@ _Parameters relevant for both the Clustering and Query mode._
 
 * **--run_id <id>**: Rather than taking the latest run, perform query (or resume clustering) on the specific run id (you can check the list of run ids in the output visualization).
 * **--n_ranks <N_RANKS>**: Takes N-best GCF hits for each BGC's membership assignment procedure (default: 5).
-
-## Clustering algorithm's parameters
-
+* **--program_db_folder <PROGRAM_DB_FOLDER>**: Path to the HMM libraries (default: /mnt/local_scratch/kauts001/general-env/bin/bigslice-models).
 
 ## CPU/RAM usage optimization
+
+* **-t|--num_threads <N>**: The number of parallel jobs to run (default: 56).
+* **--hmmscan_chunk_size <N>**: Split biosyn_pfam scanning into chunks of N BGCs (default: 100)
+* **--subpfam_chunk_size <N>**: Split sub_pfam scanning into chunks of N BGCs (default: 100)
+* **--extraction_chunk_size <EXTRACTION_CHUNK_SIZE>**: Split features extraction into chunks of N BGCs (default: 100)
+* **--scratch**: Don't load the Sqlite3 database into memory (lower RAM usage, but potentially slower).
