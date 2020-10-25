@@ -18,7 +18,7 @@ _Given existing GCF models from [Mode 1], perform features extraction and member
 _Parameters relevant for both the Clustering and Query mode._
 
 * **--run_id <id>**: Rather than taking the latest run, perform query (or resume clustering) on the specific run id (you can check the list of run ids in the output visualization).
-* **--n_ranks <N_RANKS>* akes N-best GCF hits for each BGC's membership assignment procedure (default: 5).
+* **--n_ranks <N_RANKS>**: Takes N-best GCF hits for each BGC's membership assignment procedure (default: 5).
 
 ## Clustering algorithm's parameters
 
